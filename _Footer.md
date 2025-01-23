@@ -1,4 +1,3 @@
-
 ## 📎 Thank you for Reading!
 Made with 💖 by the Ragify team. 
 
